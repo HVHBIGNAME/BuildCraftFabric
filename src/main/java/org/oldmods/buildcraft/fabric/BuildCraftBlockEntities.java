@@ -20,6 +20,9 @@ import net.fabricmc.fabric.api.transfer.v1.fluid.FluidStorage;
 import org.oldmods.buildcraft.fluid.FluidPipeBlockEntity;
 import org.oldmods.buildcraft.fluid.TankBlockEntity;
 import org.oldmods.buildcraft.fluid.PumpBlockEntity;
+import org.oldmods.buildcraft.power.PowerPipeBlockEntity;
+import org.oldmods.buildcraft.combustion.CombustionBlockEntity;
+import org.oldmods.buildcraft.refining.RefineryBlockEntity;
 
 public final class BuildCraftBlockEntities {
     public static final BlockEntityType<TankBlockEntity> TANK = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
@@ -29,6 +32,13 @@ public final class BuildCraftBlockEntities {
     public static final BlockEntityType<FluidPipeBlockEntity> FLUID_PIPE = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
             BuildCraft.id("fluid_pipe"), FabricBlockEntityTypeBuilder.create(FluidPipeBlockEntity::new,
                     BuildCraftBlocks.FLUID_PIPES.values().toArray(Block[]::new)).build());
+    public static final BlockEntityType<PowerPipeBlockEntity> POWER_PIPE = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+            BuildCraft.id("power_pipe"), FabricBlockEntityTypeBuilder.create(PowerPipeBlockEntity::new,
+                    BuildCraftBlocks.POWER_PIPES.values().toArray(Block[]::new)).build());
+    public static final BlockEntityType<CombustionBlockEntity> COMBUSTION_ENGINE = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+            BuildCraft.id("engine_combustion"), FabricBlockEntityTypeBuilder.create(CombustionBlockEntity::new, BuildCraftBlocks.COMBUSTION_ENGINE).build());
+    public static final BlockEntityType<RefineryBlockEntity> REFINERY = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+            BuildCraft.id("refinery"), FabricBlockEntityTypeBuilder.create(RefineryBlockEntity::new, BuildCraftBlocks.REFINERY).build());
     public static final BlockEntityType<PipeBlockEntity> PIPE = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
             BuildCraft.id("pipe"), FabricBlockEntityTypeBuilder.create(PipeBlockEntity::new,
                     BuildCraftBlocks.ITEM_PIPES.values().toArray(Block[]::new)).build());
@@ -45,6 +55,8 @@ public final class BuildCraftBlockEntities {
         FluidStorage.SIDED.registerForBlockEntity(PumpBlockEntity::storage, PUMP);
         FluidStorage.SIDED.registerForBlockEntity((pipe, side) -> pipe.kind() == PipeKind.SANDSTONE
                 ? null : pipe.storage(side), FLUID_PIPE);
+        FluidStorage.SIDED.registerForBlockEntity(CombustionBlockEntity::storage, COMBUSTION_ENGINE);
+        FluidStorage.SIDED.registerForBlockEntity(RefineryBlockEntity::storage, REFINERY);
         ItemStorage.SIDED.registerForBlockEntity((pipe, side) -> pipe.kind() == PipeKind.SANDSTONE
                 ? null : pipe.storage(side == null ? Direction.UP : side), PIPE);
         ItemStorage.SIDED.registerForBlockEntity((engine, side) -> engine.redstone() ? Storage.empty() : ContainerStorage.of(engine, side), ENGINE);

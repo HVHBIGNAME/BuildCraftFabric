@@ -10,6 +10,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 
 import org.oldmods.buildcraft.core.item.WrenchItem;
+import org.oldmods.buildcraft.oil.BuildCraftFluids;
 
 public final class BuildCraftItems {
     public static final Item GEAR_WOOD = register("gear_wood", Item::new, new Item.Properties());
@@ -24,7 +25,8 @@ public final class BuildCraftItems {
     }
 
     public static List<Item> all() {
-        return List.of(GEAR_WOOD, GEAR_STONE, GEAR_IRON, GEAR_GOLD, GEAR_DIAMOND, WRENCH, PIPE_SEALANT);
+        return List.of(GEAR_WOOD, GEAR_STONE, GEAR_IRON, GEAR_GOLD, GEAR_DIAMOND, WRENCH, PIPE_SEALANT,
+                BuildCraftFluids.OIL_BUCKET, BuildCraftFluids.FUEL_BUCKET);
     }
 
     private static Item register(String name, Function<Item.Properties, Item> factory, Item.Properties properties) {
