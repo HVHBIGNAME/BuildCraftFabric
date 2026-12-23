@@ -1,0 +1,654 @@
+{
+  "variants": {
+    "facing=up,stage=0,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_0_0"
+    },
+    "facing=down,stage=0,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_0_0",
+      "x": 180
+    },
+    "facing=north,stage=0,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_0_0",
+      "x": 90
+    },
+    "facing=south,stage=0,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_0_0",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=0,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_0_0",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=0,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_0_0",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=0,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_0_1"
+    },
+    "facing=down,stage=0,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_0_1",
+      "x": 180
+    },
+    "facing=north,stage=0,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_0_1",
+      "x": 90
+    },
+    "facing=south,stage=0,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_0_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=0,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_0_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=0,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_0_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=0,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_0_2"
+    },
+    "facing=down,stage=0,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_0_2",
+      "x": 180
+    },
+    "facing=north,stage=0,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_0_2",
+      "x": 90
+    },
+    "facing=south,stage=0,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_0_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=0,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_0_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=0,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_0_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=0,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_0_3"
+    },
+    "facing=down,stage=0,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_0_3",
+      "x": 180
+    },
+    "facing=north,stage=0,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_0_3",
+      "x": 90
+    },
+    "facing=south,stage=0,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_0_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=0,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_0_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=0,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_0_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=0,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_0_4"
+    },
+    "facing=down,stage=0,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_0_4",
+      "x": 180
+    },
+    "facing=north,stage=0,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_0_4",
+      "x": 90
+    },
+    "facing=south,stage=0,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_0_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=0,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_0_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=0,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_0_4",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=1,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_1_0"
+    },
+    "facing=down,stage=1,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_1_0",
+      "x": 180
+    },
+    "facing=north,stage=1,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_1_0",
+      "x": 90
+    },
+    "facing=south,stage=1,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_1_0",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=1,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_1_0",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=1,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_1_0",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=1,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_1_1"
+    },
+    "facing=down,stage=1,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_1_1",
+      "x": 180
+    },
+    "facing=north,stage=1,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_1_1",
+      "x": 90
+    },
+    "facing=south,stage=1,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_1_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=1,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_1_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=1,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_1_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=1,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_1_2"
+    },
+    "facing=down,stage=1,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_1_2",
+      "x": 180
+    },
+    "facing=north,stage=1,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_1_2",
+      "x": 90
+    },
+    "facing=south,stage=1,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_1_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=1,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_1_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=1,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_1_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=1,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_1_3"
+    },
+    "facing=down,stage=1,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_1_3",
+      "x": 180
+    },
+    "facing=north,stage=1,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_1_3",
+      "x": 90
+    },
+    "facing=south,stage=1,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_1_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=1,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_1_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=1,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_1_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=1,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_1_4"
+    },
+    "facing=down,stage=1,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_1_4",
+      "x": 180
+    },
+    "facing=north,stage=1,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_1_4",
+      "x": 90
+    },
+    "facing=south,stage=1,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_1_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=1,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_1_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=1,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_1_4",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=2,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_2_0"
+    },
+    "facing=down,stage=2,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_2_0",
+      "x": 180
+    },
+    "facing=north,stage=2,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_2_0",
+      "x": 90
+    },
+    "facing=south,stage=2,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_2_0",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=2,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_2_0",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=2,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_2_0",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=2,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_2_1"
+    },
+    "facing=down,stage=2,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_2_1",
+      "x": 180
+    },
+    "facing=north,stage=2,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_2_1",
+      "x": 90
+    },
+    "facing=south,stage=2,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_2_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=2,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_2_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=2,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_2_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=2,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_2_2"
+    },
+    "facing=down,stage=2,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_2_2",
+      "x": 180
+    },
+    "facing=north,stage=2,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_2_2",
+      "x": 90
+    },
+    "facing=south,stage=2,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_2_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=2,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_2_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=2,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_2_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=2,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_2_3"
+    },
+    "facing=down,stage=2,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_2_3",
+      "x": 180
+    },
+    "facing=north,stage=2,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_2_3",
+      "x": 90
+    },
+    "facing=south,stage=2,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_2_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=2,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_2_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=2,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_2_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=2,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_2_4"
+    },
+    "facing=down,stage=2,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_2_4",
+      "x": 180
+    },
+    "facing=north,stage=2,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_2_4",
+      "x": 90
+    },
+    "facing=south,stage=2,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_2_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=2,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_2_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=2,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_2_4",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=3,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_3_0"
+    },
+    "facing=down,stage=3,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_3_0",
+      "x": 180
+    },
+    "facing=north,stage=3,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_3_0",
+      "x": 90
+    },
+    "facing=south,stage=3,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_3_0",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=3,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_3_0",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=3,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_3_0",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=3,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_3_1"
+    },
+    "facing=down,stage=3,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_3_1",
+      "x": 180
+    },
+    "facing=north,stage=3,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_3_1",
+      "x": 90
+    },
+    "facing=south,stage=3,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_3_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=3,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_3_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=3,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_3_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=3,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_3_2"
+    },
+    "facing=down,stage=3,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_3_2",
+      "x": 180
+    },
+    "facing=north,stage=3,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_3_2",
+      "x": 90
+    },
+    "facing=south,stage=3,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_3_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=3,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_3_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=3,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_3_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=3,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_3_3"
+    },
+    "facing=down,stage=3,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_3_3",
+      "x": 180
+    },
+    "facing=north,stage=3,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_3_3",
+      "x": 90
+    },
+    "facing=south,stage=3,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_3_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=3,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_3_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=3,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_3_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=3,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_3_4"
+    },
+    "facing=down,stage=3,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_3_4",
+      "x": 180
+    },
+    "facing=north,stage=3,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_3_4",
+      "x": 90
+    },
+    "facing=south,stage=3,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_3_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=3,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_3_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=3,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_3_4",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=4,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_4_0"
+    },
+    "facing=down,stage=4,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_4_0",
+      "x": 180
+    },
+    "facing=north,stage=4,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_4_0",
+      "x": 90
+    },
+    "facing=south,stage=4,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_4_0",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=4,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_4_0",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=4,stroke=0": {
+      "model": "buildcraft:block/engine_redstone_4_0",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=4,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_4_1"
+    },
+    "facing=down,stage=4,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_4_1",
+      "x": 180
+    },
+    "facing=north,stage=4,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_4_1",
+      "x": 90
+    },
+    "facing=south,stage=4,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_4_1",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=4,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_4_1",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=4,stroke=1": {
+      "model": "buildcraft:block/engine_redstone_4_1",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=4,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_4_2"
+    },
+    "facing=down,stage=4,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_4_2",
+      "x": 180
+    },
+    "facing=north,stage=4,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_4_2",
+      "x": 90
+    },
+    "facing=south,stage=4,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_4_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=4,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_4_2",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=4,stroke=2": {
+      "model": "buildcraft:block/engine_redstone_4_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=4,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_4_3"
+    },
+    "facing=down,stage=4,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_4_3",
+      "x": 180
+    },
+    "facing=north,stage=4,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_4_3",
+      "x": 90
+    },
+    "facing=south,stage=4,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_4_3",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=4,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_4_3",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=4,stroke=3": {
+      "model": "buildcraft:block/engine_redstone_4_3",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,stage=4,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_4_4"
+    },
+    "facing=down,stage=4,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_4_4",
+      "x": 180
+    },
+    "facing=north,stage=4,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_4_4",
+      "x": 90
+    },
+    "facing=south,stage=4,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_4_4",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,stage=4,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_4_4",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,stage=4,stroke=4": {
+      "model": "buildcraft:block/engine_redstone_4_4",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

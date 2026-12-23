@@ -1,0 +1,102 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+version = "${mod_version}+mc${minecraft_version}"
+group = maven_group
+
+base {
+    archivesName = archives_base_name
+}
+
+configurations {
+    gametestSupport { transitive = false }
+}
+
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        buildcraft {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    include "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    gametestSupport fabricApi.module('fabric-gametest-api-v1', fabric_api_version)
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'buildcraft-test'
+        enableGameTests = true
+        enableClientGameTests = true
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    def properties = [version: project.version, minecraft_version: minecraft_version,
+                      loader_version: loader_version, fabric_api_version: fabric_api_version]
+    inputs.properties(properties)
+    filesMatching('fabric.mod.json') {
+        expand(properties)
+    }
+}
+
+tasks.withType(Jar).configureEach {
+    from('LICENSE')
+    from('NOTICE.md')
+    from('LICENSES') { into('LICENSES') }
+    from(['docs/STATUS.md', 'docs/asset-provenance.json']) { into('docs') }
+}
+
+tasks.register('gametestJar', Jar) {
+    destinationDirectory = layout.buildDirectory.dir('testlibs')
+    archiveClassifier = 'gametest'
+    from sourceSets.gametest.output
+}
+
+tasks.register('testDistribution', net.fabricmc.loom.task.prod.ServerProductionRunTask) {
+    mustRunAfter tasks.named('runGameTest')
+    installerVersion = '1.1.1'
+    mods.setFrom(tasks.named('jar'), tasks.named('gametestJar'), configurations.gametestSupport)
+    runDir = layout.buildDirectory.dir('run/distributionTest')
+    jvmArgs.add('-Dfabric-api.gametest')
+}
+
+tasks.named('runClientGameTest') {
+    mustRunAfter tasks.named('testDistribution'), tasks.named('runGameTest')
+}
+
+tasks.register('verifyDistribution') {
+    dependsOn tasks.named('testDistribution')
+    def log = layout.buildDirectory.file('run/distributionTest/logs/latest.log')
+    inputs.file(log)
+    doLast {
+        if (!(log.get().asFile.getText('UTF-8') =~ /All \d+ required tests passed/)) {
+            throw new GradleException('The packaged mod did not complete its game tests. See distributionTest/logs/latest.log.')
+        }
+    }
+}
+
+tasks.register('stageRelease', Sync) {
+    dependsOn tasks.named('verifyDistribution')
+    from tasks.named('jar')
+    into layout.projectDirectory.dir('dist')
+}

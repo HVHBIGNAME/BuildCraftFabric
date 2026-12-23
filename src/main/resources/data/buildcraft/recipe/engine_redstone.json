@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "www",
+    " g ",
+    "GpG"
+  ],
+  "key": {
+    "w": "#minecraft:planks",
+    "g": "minecraft:glass",
+    "G": "#c:gears/wooden",
+    "p": "minecraft:piston"
+  },
+  "result": {
+    "id": "buildcraft:engine_redstone",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lgr"
+  ],
+  "key": {
+    "l": "#c:cobblestones/normal",
+    "g": "minecraft:glass",
+    "r": "#c:cobblestones/normal"
+  },
+  "result": {
+    "id": "buildcraft:pipe_cobblestone_item",
+    "count": 8
+  }
+}

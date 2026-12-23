@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "buildcraft-test",
+  "version": "1.0.0",
+  "name": "BuildCraft Game Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["org.oldmods.buildcraft.test.CoreGameTests", "org.oldmods.buildcraft.test.TransportGameTests", "org.oldmods.buildcraft.test.QuarryGameTests", "org.oldmods.buildcraft.test.TankGameTests", "org.oldmods.buildcraft.test.FluidTransportGameTests", "org.oldmods.buildcraft.test.PumpGameTests"],
+    "fabric-client-gametest": ["org.oldmods.buildcraft.test.ClientSmokeTest"]
+  },
+  "depends": { "buildcraft": "*" }
+}

@@ -1,0 +1,117 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "facing": "down"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_down_filled"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "facing": "up|north|south|west|east"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_down"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "facing": "up"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_up_filled"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "facing": "down|north|south|west|east"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_up"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_north_filled"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "facing": "down|up|south|west|east"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_north"
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_south_filled"
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "facing": "down|up|north|west|east"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_south"
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_west_filled"
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "facing": "down|up|north|south|east"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_west"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_east_filled"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "facing": "down|up|north|south|west"
+      },
+      "apply": {
+        "model": "buildcraft:block/pipe_wood_item_east"
+      }
+    }
+  ]
+}

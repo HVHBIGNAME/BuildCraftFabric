@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_material": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "#c:gears/stone" }] } },
+    "has_recipe": { "trigger": "minecraft:recipe_unlocked", "conditions": { "recipes": ["buildcraft:gear_iron"] } }
+  },
+  "requirements": [["has_material", "has_recipe"]],
+  "rewards": { "recipes": ["buildcraft:gear_iron"] }
+}

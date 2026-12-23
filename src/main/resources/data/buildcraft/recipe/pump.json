@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iri",
+    "igi",
+    "tbt"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "r": "minecraft:redstone",
+    "g": "#c:gears/iron",
+    "t": "buildcraft:tank",
+    "b": "minecraft:bucket"
+  },
+  "result": {
+    "id": "buildcraft:pump",
+    "count": 1
+  }
+}

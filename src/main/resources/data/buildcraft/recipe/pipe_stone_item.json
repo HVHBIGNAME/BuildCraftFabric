@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lgr"
+  ],
+  "key": {
+    "l": "minecraft:stone",
+    "g": "minecraft:glass",
+    "r": "minecraft:stone"
+  },
+  "result": {
+    "id": "buildcraft:pipe_stone_item",
+    "count": 8
+  }
+}

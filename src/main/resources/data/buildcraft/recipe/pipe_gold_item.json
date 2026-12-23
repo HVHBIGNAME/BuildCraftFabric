@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lgr"
+  ],
+  "key": {
+    "l": "minecraft:gold_ingot",
+    "g": "minecraft:glass",
+    "r": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "buildcraft:pipe_gold_item",
+    "count": 8
+  }
+}

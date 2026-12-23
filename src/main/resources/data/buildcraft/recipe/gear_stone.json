@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "buildcraft:gears",
+  "pattern": [" s ", "sgs", " s "],
+  "key": { "s": "#c:cobblestones/normal", "g": "#c:gears/wooden" },
+  "result": { "id": "buildcraft:gear_stone", "count": 1 }
+}

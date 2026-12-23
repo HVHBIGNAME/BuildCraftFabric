@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "l",
+    "t"
+  ],
+  "key": {
+    "l": "minecraft:lapis_lazuli",
+    "t": "minecraft:redstone_torch"
+  },
+  "result": {
+    "id": "buildcraft:landmark",
+    "count": 1
+  }
+}

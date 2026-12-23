@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "buildcraft:gears",
+  "pattern": [" i ", "igi", " i "],
+  "key": { "i": "minecraft:iron_ingot", "g": "#c:gears/stone" },
+  "result": { "id": "buildcraft:gear_iron", "count": 1 }
+}

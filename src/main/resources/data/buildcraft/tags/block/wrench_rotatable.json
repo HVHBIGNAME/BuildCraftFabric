@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:furnace",
+    "minecraft:blast_furnace",
+    "minecraft:smoker",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:observer",
+    "minecraft:hopper",
+    "minecraft:piston",
+    "minecraft:sticky_piston",
+    "buildcraft:pipe_wood_item",
+    "buildcraft:pipe_iron_item",
+    "buildcraft:engine_redstone",
+    "buildcraft:engine_stirling",
+    "buildcraft:pipe_wood_fluid",
+    "buildcraft:pipe_iron_fluid"
+  ]
+}

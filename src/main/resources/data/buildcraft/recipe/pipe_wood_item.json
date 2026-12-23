@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lgr"
+  ],
+  "key": {
+    "l": "#minecraft:planks",
+    "g": "minecraft:glass",
+    "r": "#minecraft:planks"
+  },
+  "result": {
+    "id": "buildcraft:pipe_wood_item",
+    "count": 8
+  }
+}

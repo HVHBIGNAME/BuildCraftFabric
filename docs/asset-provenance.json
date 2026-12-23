@@ -1,0 +1,211 @@
+{
+  "upstream_commit": "74463a28c1784cc28a716dfd5c989df012b34b91",
+  "license": "MMPL-1.0.1",
+  "textures": [
+    {
+      "source": "buildcrafttransport/textures/pipes/wood_item_clear.png",
+      "destination": "assets/buildcraft/textures/block/pipe_wood_item.png",
+      "sha256": "8f1e387a9081a4b1977e0d371f75d06b957f1d2210e3da5a555a0b5837185828"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/wood_item_filled.png",
+      "destination": "assets/buildcraft/textures/block/pipe_wood_item_filled.png",
+      "sha256": "8cf51fed91092226d70762bfb67b956cc9a6d744fc293e3eedad8a83e32e767a"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/cobblestone_item.png",
+      "destination": "assets/buildcraft/textures/block/pipe_cobblestone_item.png",
+      "sha256": "75272b1ed970fc8e617fb0df4e60c445e30ca1014f4906f069ff4b4ad942f732"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/stone_item.png",
+      "destination": "assets/buildcraft/textures/block/pipe_stone_item.png",
+      "sha256": "45e015cc7163132faf38395dc2d37145a42069a0b13215dd0762bef333ee0eb2"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/gold_item.png",
+      "destination": "assets/buildcraft/textures/block/pipe_gold_item.png",
+      "sha256": "39ce9e00806d04c7343416178837c8dd551613e8f891aa0076ff4d6bdd17712b"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/iron_item_clear.png",
+      "destination": "assets/buildcraft/textures/block/pipe_iron_item.png",
+      "sha256": "6838ed3ae0a70e4cfde32e60bdb2ba884781161abc5a610836685089d4308d10"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/iron_item_filled.png",
+      "destination": "assets/buildcraft/textures/block/pipe_iron_item_filled.png",
+      "sha256": "94ead4b3127e504f930cd6135f3aaea2b9fbc8136885417f0b61a98cb0e46dd0"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/sandstone_item.png",
+      "destination": "assets/buildcraft/textures/block/pipe_sandstone_item.png",
+      "sha256": "0449b45d75e9dc89f16b23baeacb3c5b096f68e2c1f611f65db2a4618893618c"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/void_item.png",
+      "destination": "assets/buildcraft/textures/block/pipe_void_item.png",
+      "sha256": "47584bb04b1fa4af5f58ea674d273e752bcf4272337f6cbc622c6b8f1de4e773"
+    },
+    {
+      "source": "buildcraftcore/textures/blocks/engine/wood/back.png",
+      "destination": "assets/buildcraft/textures/block/engine_redstone_back.png",
+      "sha256": "a6b9247f81034b0852c4cc27753b04fb9e60ae177d7bf2b98d2bee12f9346a15"
+    },
+    {
+      "source": "buildcraftcore/textures/blocks/engine/wood/side.png",
+      "destination": "assets/buildcraft/textures/block/engine_redstone_side.png",
+      "sha256": "053ad938b7dd0569e7cd35214493adf7cfec4596cdafeacf2dee006372b376ed"
+    },
+    {
+      "source": "buildcraftlib/textures/blocks/engine/trunk_blue.png",
+      "destination": "assets/buildcraft/textures/block/engine_trunk_blue.png",
+      "sha256": "72555106fc3d4fc99861fbfd59f7f3c9c12e9134da6dc69fcfdc898942128c2d"
+    },
+    {
+      "source": "buildcraftlib/textures/blocks/engine/trunk_green.png",
+      "destination": "assets/buildcraft/textures/block/engine_trunk_green.png",
+      "sha256": "4b0614385a579c7d15730f97e758e327c09144dcfe342f72df2a162d31c91e21"
+    },
+    {
+      "source": "buildcraftlib/textures/blocks/engine/trunk_yellow.png",
+      "destination": "assets/buildcraft/textures/block/engine_trunk_yellow.png",
+      "sha256": "4b41012e76c507449fd41e59ebdcc28fcc7f9b967351a4bb150e3cab6f43f9d0"
+    },
+    {
+      "source": "buildcraftlib/textures/blocks/engine/trunk_red.png",
+      "destination": "assets/buildcraft/textures/block/engine_trunk_red.png",
+      "sha256": "5103ca24423f96e1ae5f235d042cfcd7be3bea0b9b1740327babb8f050c61911"
+    },
+    {
+      "source": "buildcraftlib/textures/blocks/engine/trunk_overheat.png",
+      "destination": "assets/buildcraft/textures/block/engine_trunk_overheat.png",
+      "sha256": "b9a0e067c18425c37f1d796c8f73a34bd26a851ddfd1af77207ab21ed4cbcd6d"
+    },
+    {
+      "source": "buildcraftenergy/textures/blocks/engine/stone/back.png",
+      "destination": "assets/buildcraft/textures/block/engine_stirling_back.png",
+      "sha256": "6910e3f52202198e2b887fef898b840030347660d149b810612703e0c303472c"
+    },
+    {
+      "source": "buildcraftenergy/textures/blocks/engine/stone/side.png",
+      "destination": "assets/buildcraft/textures/block/engine_stirling_side.png",
+      "sha256": "fc6ec41c9c3c1ca61dda8af983de3f12c7a0563e1a54a5ca841610537b8c3503"
+    },
+    {
+      "source": "buildcraftbuilders/textures/blocks/quarry/normal/front.png",
+      "destination": "assets/buildcraft/textures/block/quarry_front.png",
+      "sha256": "4b439c7f909368b088f7f5e137dc4b11be2e38092fdec7c825c5dcf6723422c1"
+    },
+    {
+      "source": "buildcraftbuilders/textures/blocks/quarry/normal/back.png",
+      "destination": "assets/buildcraft/textures/block/quarry_back.png",
+      "sha256": "d1618834c9f92a280c7db20b9cc85f405d952f1c458af26ba120adccf874578d"
+    },
+    {
+      "source": "buildcraftbuilders/textures/blocks/quarry/normal/side.png",
+      "destination": "assets/buildcraft/textures/block/quarry_side.png",
+      "sha256": "fe874ec22293ba687ac4004e8d5f6e737fc73934a47502835631a80e33b35d47"
+    },
+    {
+      "source": "buildcraftbuilders/textures/blocks/quarry/normal/top.png",
+      "destination": "assets/buildcraft/textures/block/quarry_top.png",
+      "sha256": "d947ef0aeb459733e9cbf368564697394fc03f38f8b08809ec8297270755203c"
+    },
+    {
+      "source": "buildcraftbuilders/textures/blocks/quarry/normal/bottom.png",
+      "destination": "assets/buildcraft/textures/block/quarry_bottom.png",
+      "sha256": "7e44665533e65cb0bba85e24a1bc1a66b4814677e9998211cfe1929657789d64"
+    },
+    {
+      "source": "buildcraftbuilders/textures/blocks/frame/default.png",
+      "destination": "assets/buildcraft/textures/block/frame.png",
+      "sha256": "5a79c5cbd98ca15ec6c057ef3079b3f80df6f4a6a507fe311cb487c512814b1f"
+    },
+    {
+      "source": "buildcraftcore/textures/blocks/marker_volume.png",
+      "destination": "assets/buildcraft/textures/block/landmark.png",
+      "sha256": "1141092771fee77a732ef915a986e0b295d2894302974bf64979ca059efcd2f9"
+    },
+    {
+      "source": "buildcrafttransport/textures/items/pipewaterproof.png",
+      "destination": "assets/buildcraft/textures/item/pipe_sealant.png",
+      "sha256": "38f9b157423e1a4d3d3b7013e1905956c86d049ca75a7ceabc4a20cb7eb9f3ad"
+    },
+    {
+      "source": "buildcraftfactory/textures/blocks/tank/side.png",
+      "destination": "assets/buildcraft/textures/block/tank_side.png",
+      "sha256": "7edb5a33a0cf16c535586fb364151fdfe5fa43c2f3067bd0f8dc4cc29c0b6d97"
+    },
+    {
+      "source": "buildcraftfactory/textures/blocks/tank/end.png",
+      "destination": "assets/buildcraft/textures/block/tank_end.png",
+      "sha256": "a38970a15001e22d0b8ac3301ea2b4863b74e0967a268afe89be2f28f1566362"
+    },
+    {
+      "source": "buildcraftfactory/textures/blocks/pump/top.png",
+      "destination": "assets/buildcraft/textures/block/pump_top.png",
+      "sha256": "7680ebdd87edc4185789e1419ed5017d4eb6a02b86a59a31d9911c9148236ab1"
+    },
+    {
+      "source": "buildcraftfactory/textures/blocks/pump/bottom.png",
+      "destination": "assets/buildcraft/textures/block/pump_bottom.png",
+      "sha256": "8494471d1af62ca853539b86fefd82623d44804c765a1b0db9ac93884d1424a2"
+    },
+    {
+      "source": "buildcraftfactory/textures/blocks/pump/side.png",
+      "destination": "assets/buildcraft/textures/block/pump_side.png",
+      "sha256": "f45dbf343682b79d5a52053596f1883670dd4e5d9d69187839804fa6958b9e2b"
+    },
+    {
+      "source": "buildcraftfactory/textures/blocks/pump/tube.png",
+      "destination": "assets/buildcraft/textures/block/pump_tube.png",
+      "sha256": "293ef61271641290af51fbf2a8a835b1109db2fb86b4aaca32b64cce543fc4f9"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/wood_fluid_clear.png",
+      "destination": "assets/buildcraft/textures/block/pipe_wood_fluid.png",
+      "sha256": "d68b31f79b43a8fcebc23e0e4d87d9f8aa9831602f4b49f691714d77ecf7905e"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/wood_fluid_filled.png",
+      "destination": "assets/buildcraft/textures/block/pipe_wood_fluid_filled.png",
+      "sha256": "8c6725c85ed0325f1514231fd10acfe548fe10c7ad2cc040e7427bb19f0c717a"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/cobblestone_fluid.png",
+      "destination": "assets/buildcraft/textures/block/pipe_cobblestone_fluid.png",
+      "sha256": "8e45a95967507d15439f0d10d7b61e3e45e76ac613c4d24d4a2172ae06aa37a8"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/stone_fluid.png",
+      "destination": "assets/buildcraft/textures/block/pipe_stone_fluid.png",
+      "sha256": "911c886db8a7dfd0adad808c5f76534ccd7b108747492c636c3f20d1d4682646"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/gold_fluid.png",
+      "destination": "assets/buildcraft/textures/block/pipe_gold_fluid.png",
+      "sha256": "2c481b2ca1759ff3bc4605b6ef4546124a175c61ea1b9ecf4b441e8ca6772a0a"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/iron_fluid_clear.png",
+      "destination": "assets/buildcraft/textures/block/pipe_iron_fluid.png",
+      "sha256": "31498ef2c69f25762a63bfa3471f91e77a5e6a1f3c0ffaa3c68629030b5f6c4a"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/iron_fluid_filled.png",
+      "destination": "assets/buildcraft/textures/block/pipe_iron_fluid_filled.png",
+      "sha256": "08d9157d7878d56e5d99457397b167719804711ec34c521e7f61a3d1f4d52c4b"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/sandstone_fluid.png",
+      "destination": "assets/buildcraft/textures/block/pipe_sandstone_fluid.png",
+      "sha256": "f61d2a3841001cadfc138d8ea1d87a77e62650ce8a1840dc9cd1252474eeebc4"
+    },
+    {
+      "source": "buildcrafttransport/textures/pipes/void_fluid.png",
+      "destination": "assets/buildcraft/textures/block/pipe_void_fluid.png",
+      "sha256": "dc02e61098b3ce193e0f960f1652d83c53b42dfc2296a2d14f4755ea269dd299"
+    }
+  ]
+}

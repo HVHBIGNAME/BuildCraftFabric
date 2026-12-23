@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lgr"
+  ],
+  "key": {
+    "l": "minecraft:iron_ingot",
+    "g": "minecraft:glass",
+    "r": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "buildcraft:pipe_iron_item",
+    "count": 8
+  }
+}

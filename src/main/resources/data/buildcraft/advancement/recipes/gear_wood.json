@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_material": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "#c:rods/wooden" }] } },
+    "has_recipe": { "trigger": "minecraft:recipe_unlocked", "conditions": { "recipes": ["buildcraft:gear_wood"] } }
+  },
+  "requirements": [["has_material", "has_recipe"]],
+  "rewards": { "recipes": ["buildcraft:gear_wood"] }
+}

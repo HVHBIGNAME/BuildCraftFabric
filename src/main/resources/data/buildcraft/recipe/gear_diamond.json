@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "buildcraft:gears",
+  "pattern": [" d ", "dgd", " d "],
+  "key": { "d": "minecraft:diamond", "g": "#c:gears/gold" },
+  "result": { "id": "buildcraft:gear_diamond", "count": 1 }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "buildcraft:pipe_gold_item",
+    "buildcraft:pipe_sealant"
+  ],
+  "result": {
+    "id": "buildcraft:pipe_gold_fluid",
+    "count": 1
+  }
+}

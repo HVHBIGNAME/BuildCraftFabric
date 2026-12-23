@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lgr"
+  ],
+  "key": {
+    "l": "minecraft:sandstone",
+    "g": "minecraft:glass",
+    "r": "minecraft:sandstone"
+  },
+  "result": {
+    "id": "buildcraft:pipe_sandstone_item",
+    "count": 8
+  }
+}

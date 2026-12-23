@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "buildcraft:block/pump_side",
+    "up": "buildcraft:block/pump_top",
+    "down": "buildcraft:block/pump_bottom",
+    "north": "buildcraft:block/pump_side",
+    "south": "buildcraft:block/pump_side",
+    "east": "buildcraft:block/pump_side",
+    "west": "buildcraft:block/pump_side"
+  }
+}

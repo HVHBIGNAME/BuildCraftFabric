@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "www",
+    " g ",
+    "GpG"
+  ],
+  "key": {
+    "w": "#c:cobblestones/normal",
+    "g": "minecraft:glass",
+    "G": "#c:gears/stone",
+    "p": "minecraft:piston"
+  },
+  "result": {
+    "id": "buildcraft:engine_stirling",
+    "count": 1
+  }
+}
