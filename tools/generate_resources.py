@@ -109,9 +109,33 @@ def pipes(flow="item"):
         block_item(name)
         if flow == "fluid":
             shapeless(name, [f"buildcraft:pipe_{kind}_item", "buildcraft:pipe_sealant"])
-        else:
+        elif flow == "item":
             recipe(name, ["lgr"], {"l": material, "g": "minecraft:glass",
                                    "r": "minecraft:redstone" if kind == "void" else material}, 8)
+        else:
+            block_item(name)
+
+
+def power_pipes():
+    ingredients = {"wood": "#minecraft:planks", "cobblestone": "#c:cobblestones/normal",
+                   "stone": "minecraft:stone", "gold": "minecraft:gold_ingot", "iron": "minecraft:iron_ingot",
+                   "diamond": "minecraft:diamond"}
+    for kind in ("wood", "cobblestone", "stone", "gold", "iron", "diamond"):
+        name = f"pipe_{kind}_power"
+        directional = kind in ("wood", "iron")
+        source = f"{kind}_power" + ("_clear" if directional else "")
+        base = texture(f"buildcrafttransport/textures/pipes/{source}.png", f"block/{name}")
+        model(name, {"pipe": {"sprite": base, "force_translucent": True}, "particle": base},
+              [cuboid([4, 4, 4], [12, 12, 12], "#pipe")])
+        multipart = [{"apply": {"model": f"buildcraft:block/{name}"}}]
+        for side, (start, end) in {"down": ([4, 0, 4], [12, 4, 12]), "up": ([4, 12, 4], [12, 16, 12]),
+                                   "north": ([4, 4, 0], [12, 12, 4]), "south": ([4, 4, 12], [12, 12, 16]),
+                                   "west": ([0, 4, 4], [4, 12, 12]), "east": ([12, 4, 4], [16, 12, 12])}.items():
+            arm = f"{name}_{side}"
+            model(arm, {"pipe": {"sprite": base, "force_translucent": True}, "particle": base}, [cuboid(start, end, "#pipe")])
+            multipart.append({"when": {side: "true"}, "apply": {"model": f"buildcraft:block/{arm}"}})
+        write(f"assets/buildcraft/blockstates/{name}.json", {"multipart": multipart})
+        block_item(name)
 
 
 def engines():
@@ -232,6 +256,39 @@ def fluids():
     pipes("fluid")
 
 
+def silicon_robotics():
+    def cube_machine(name, module, folder, faces):
+        textures = {face: texture(f"{module}/textures/blocks/{folder}/{source}.png", f"block/{name}_{face}")
+                    for face, source in faces.items()}
+        write(f"assets/buildcraft/models/block/{name}.json", {"parent": "minecraft:block/cube", "textures": {
+            "particle": textures[next(iter(textures))], "down": textures.get("down", next(iter(textures.values()))),
+            "up": textures.get("up", next(iter(textures.values()))),
+            "north": textures.get("side", next(iter(textures.values()))),
+            "south": textures.get("side", next(iter(textures.values()))),
+            "east": textures.get("side", next(iter(textures.values()))),
+            "west": textures.get("side", next(iter(textures.values())))}})
+        write(f"assets/buildcraft/blockstates/{name}.json", {"variants": {"": {"model": f"buildcraft:block/{name}"}}})
+        block_item(name)
+
+    cube_machine("assembly_table", "buildcraftsilicon", "table/assembly",
+                 {"up": "top", "down": "bottom", "side": "side"})
+    cube_machine("laser", "buildcraftsilicon", "laser", {"up": "top", "down": "bottom", "side": "side"})
+    cube_machine("zone_planner", "buildcraftrobotics", "zone_planner", {"up": "top", "down": "default", "side": "front"})
+    for name in ("builder", "filler", "refinery"):
+        write(f"assets/buildcraft/models/block/{name}.json", {
+            "parent": "minecraft:block/cube_all", "textures": {"all": "minecraft:block/iron_block"}})
+        write(f"assets/buildcraft/blockstates/{name}.json", {"variants": {
+            "": {"model": f"buildcraft:block/{name}"}}})
+        block_item(name)
+    write("assets/buildcraft/models/block/engine_combustion.json", {
+        "parent": "minecraft:block/cube_all", "textures": {"all": "minecraft:block/iron_block"}})
+    write("assets/buildcraft/blockstates/engine_combustion.json", {"variants": {
+        f"facing={direction},stage={stage},stroke={stroke}": {"model": "buildcraft:block/engine_combustion"}
+        for direction in ("north", "south", "east", "west", "up", "down")
+        for stage in range(5) for stroke in range(5)}})
+    block_item("engine_combustion")
+
+
 if __name__ == "__main__":
     if not UPSTREAM.is_dir():
         raise SystemExit("Missing .reference/buildcraft: restore the pinned source checkout first.")
@@ -239,6 +296,8 @@ if __name__ == "__main__":
     engines()
     builders()
     fluids()
+    power_pipes()
+    silicon_robotics()
     update_metadata()
     manifest = {entry["destination"]: entry for entry in MANIFEST}
     (ROOT / "docs/asset-provenance.json").write_text(json.dumps({

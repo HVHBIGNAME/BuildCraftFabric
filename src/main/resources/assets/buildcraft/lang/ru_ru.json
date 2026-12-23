@@ -34,5 +34,12 @@
   "block.buildcraft.pipe_void_fluid": "Пустотная жидкостная труба",
   "block.buildcraft.tank": "Резервуар",
   "block.buildcraft.pump": "Насос",
-  "item.buildcraft.pipe_sealant": "Герметик для труб"
+  "item.buildcraft.pipe_sealant": "Герметик для труб",
+  "item.buildcraft.oil_bucket": "Ведро нефти",
+  "item.buildcraft.fuel_bucket": "Ведро топлива",
+  "block.buildcraft.engine_combustion": "Двигатель внутреннего сгорания",
+  "block.buildcraft.refinery": "Перерабатывающий завод",
+  "block.buildcraft.assembly_table": "Сборочный стол",
+  "block.buildcraft.laser": "Лазер",
+  "block.buildcraft.zone_planner": "Планировщик зоны"
 }

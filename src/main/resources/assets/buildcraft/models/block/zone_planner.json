@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "buildcraft:block/zone_planner_up",
+    "down": "buildcraft:block/zone_planner_down",
+    "up": "buildcraft:block/zone_planner_up",
+    "north": "buildcraft:block/zone_planner_side",
+    "south": "buildcraft:block/zone_planner_side",
+    "east": "buildcraft:block/zone_planner_side",
+    "west": "buildcraft:block/zone_planner_side"
+  }
+}

@@ -5,7 +5,7 @@
   "name": "BuildCraft Game Tests",
   "environment": "*",
   "entrypoints": {
-    "fabric-gametest": ["org.oldmods.buildcraft.test.CoreGameTests", "org.oldmods.buildcraft.test.TransportGameTests", "org.oldmods.buildcraft.test.QuarryGameTests", "org.oldmods.buildcraft.test.TankGameTests", "org.oldmods.buildcraft.test.FluidTransportGameTests", "org.oldmods.buildcraft.test.PumpGameTests", "org.oldmods.buildcraft.test.PowerGameTests", "org.oldmods.buildcraft.test.CombustionGameTests", "org.oldmods.buildcraft.test.RefineryGameTests", "org.oldmods.buildcraft.test.OilGameTests", "org.oldmods.buildcraft.builders2.Builders2GameTests"],
+    "fabric-gametest": ["org.oldmods.buildcraft.test.CoreGameTests", "org.oldmods.buildcraft.test.TransportGameTests", "org.oldmods.buildcraft.test.QuarryGameTests", "org.oldmods.buildcraft.test.TankGameTests", "org.oldmods.buildcraft.test.FluidTransportGameTests", "org.oldmods.buildcraft.test.PumpGameTests", "org.oldmods.buildcraft.test.PowerGameTests", "org.oldmods.buildcraft.test.CombustionGameTests", "org.oldmods.buildcraft.test.RefineryGameTests", "org.oldmods.buildcraft.test.OilGameTests", "org.oldmods.buildcraft.builders2.Builders2GameTests", "org.oldmods.buildcraft.silicon.SiliconGameTests", "org.oldmods.buildcraft.robotics.RoboticsGameTests"],
     "fabric-client-gametest": ["org.oldmods.buildcraft.test.ClientSmokeTest"]
   },
   "depends": { "buildcraft": "*" }

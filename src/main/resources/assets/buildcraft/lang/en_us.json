@@ -34,5 +34,12 @@
   "block.buildcraft.pipe_void_fluid": "Void Fluid Pipe",
   "block.buildcraft.tank": "Tank",
   "block.buildcraft.pump": "Pump",
-  "item.buildcraft.pipe_sealant": "Pipe Sealant"
+  "item.buildcraft.pipe_sealant": "Pipe Sealant",
+  "item.buildcraft.oil_bucket": "Oil Bucket",
+  "item.buildcraft.fuel_bucket": "Fuel Bucket",
+  "block.buildcraft.engine_combustion": "Combustion Engine",
+  "block.buildcraft.refinery": "Refinery",
+  "block.buildcraft.assembly_table": "Assembly Table",
+  "block.buildcraft.laser": "Laser",
+  "block.buildcraft.zone_planner": "Zone Planner"
 }

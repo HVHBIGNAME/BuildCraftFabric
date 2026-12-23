@@ -23,6 +23,9 @@ import org.oldmods.buildcraft.fluid.PumpBlockEntity;
 import org.oldmods.buildcraft.power.PowerPipeBlockEntity;
 import org.oldmods.buildcraft.combustion.CombustionBlockEntity;
 import org.oldmods.buildcraft.refining.RefineryBlockEntity;
+import org.oldmods.buildcraft.silicon.AssemblyTableBlockEntity;
+import org.oldmods.buildcraft.silicon.LaserBlockEntity;
+import org.oldmods.buildcraft.robotics.ZonePlannerBlockEntity;
 
 public final class BuildCraftBlockEntities {
     public static final BlockEntityType<TankBlockEntity> TANK = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
@@ -39,6 +42,13 @@ public final class BuildCraftBlockEntities {
             BuildCraft.id("engine_combustion"), FabricBlockEntityTypeBuilder.create(CombustionBlockEntity::new, BuildCraftBlocks.COMBUSTION_ENGINE).build());
     public static final BlockEntityType<RefineryBlockEntity> REFINERY = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
             BuildCraft.id("refinery"), FabricBlockEntityTypeBuilder.create(RefineryBlockEntity::new, BuildCraftBlocks.REFINERY).build());
+    public static final BlockEntityType<AssemblyTableBlockEntity> ASSEMBLY_TABLE = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+            BuildCraft.id("assembly_table"), FabricBlockEntityTypeBuilder.create(AssemblyTableBlockEntity::new, BuildCraftBlocks.ASSEMBLY_TABLE).build());
+    public static final BlockEntityType<LaserBlockEntity> LASER = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+            BuildCraft.id("laser"), FabricBlockEntityTypeBuilder.create(LaserBlockEntity::new, BuildCraftBlocks.LASER).build());
+    public static final BlockEntityType<ZonePlannerBlockEntity> ZONE_PLANNER = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+            BuildCraft.id("zone_planner"), FabricBlockEntityTypeBuilder.create(ZonePlannerBlockEntity::new,
+                    BuildCraftBlocks.ZONE_PLANNER).build());
     public static final BlockEntityType<PipeBlockEntity> PIPE = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
             BuildCraft.id("pipe"), FabricBlockEntityTypeBuilder.create(PipeBlockEntity::new,
                     BuildCraftBlocks.ITEM_PIPES.values().toArray(Block[]::new)).build());
@@ -62,5 +72,6 @@ public final class BuildCraftBlockEntities {
         ItemStorage.SIDED.registerForBlockEntity((engine, side) -> engine.redstone() ? Storage.empty() : ContainerStorage.of(engine, side), ENGINE);
         BuildCraftMenus.register();
         ItemStorage.SIDED.registerForBlockEntity((quarry, side) -> ContainerStorage.of(quarry, side), QUARRY);
+        ItemStorage.SIDED.registerForBlockEntity((table, side) -> ContainerStorage.of(table, side), ASSEMBLY_TABLE);
     }
 }

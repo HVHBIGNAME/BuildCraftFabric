@@ -29,6 +29,9 @@ import org.oldmods.buildcraft.power.PowerKind;
 import org.oldmods.buildcraft.power.PowerPipeBlock;
 import org.oldmods.buildcraft.combustion.CombustionBlock;
 import org.oldmods.buildcraft.refining.RefineryBlock;
+import org.oldmods.buildcraft.silicon.AssemblyTableBlock;
+import org.oldmods.buildcraft.silicon.LaserBlock;
+import org.oldmods.buildcraft.robotics.ZonePlannerBlock;
 
 public final class BuildCraftBlocks {
     public static final Map<PipeKind, PipeBlock> ITEM_PIPES = new EnumMap<>(PipeKind.class);
@@ -42,6 +45,12 @@ public final class BuildCraftBlocks {
             BlockBehaviour.Properties.of().strength(2.5F).noOcclusion().sound(SoundType.METAL));
     public static final RefineryBlock REFINERY = register("refinery", RefineryBlock::new,
             BlockBehaviour.Properties.of().strength(3F).sound(SoundType.METAL));
+    public static final AssemblyTableBlock ASSEMBLY_TABLE = register("assembly_table", AssemblyTableBlock::new,
+            BlockBehaviour.Properties.of().strength(3F).sound(SoundType.METAL));
+    public static final LaserBlock LASER = register("laser", LaserBlock::new,
+            BlockBehaviour.Properties.of().strength(3F).sound(SoundType.METAL));
+    public static final ZonePlannerBlock ZONE_PLANNER = register("zone_planner", ZonePlannerBlock::new,
+            BlockBehaviour.Properties.of().strength(2F).sound(SoundType.METAL));
     public static final EngineBlock REDSTONE_ENGINE = register("engine_redstone", p -> new EngineBlock(true, p),
             BlockBehaviour.Properties.of().strength(2.5F).noOcclusion().sound(SoundType.WOOD));
     public static final EngineBlock STIRLING_ENGINE = register("engine_stirling", p -> new EngineBlock(false, p),
@@ -79,6 +88,9 @@ public final class BuildCraftBlocks {
         result.add(PUMP);
         result.add(COMBUSTION_ENGINE);
         result.add(REFINERY);
+        result.add(ASSEMBLY_TABLE);
+        result.add(LASER);
+        result.add(ZONE_PLANNER);
         result.add(REDSTONE_ENGINE);
         result.add(STIRLING_ENGINE);
         result.add(QUARRY);

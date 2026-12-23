@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "buildcraft:block/assembly_table_up",
+    "down": "buildcraft:block/assembly_table_down",
+    "up": "buildcraft:block/assembly_table_up",
+    "north": "buildcraft:block/assembly_table_side",
+    "south": "buildcraft:block/assembly_table_side",
+    "east": "buildcraft:block/assembly_table_side",
+    "west": "buildcraft:block/assembly_table_side"
+  }
+}

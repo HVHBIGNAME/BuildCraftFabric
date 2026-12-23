@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "buildcraft:block/laser_up",
+    "down": "buildcraft:block/laser_down",
+    "up": "buildcraft:block/laser_up",
+    "north": "buildcraft:block/laser_side",
+    "south": "buildcraft:block/laser_side",
+    "east": "buildcraft:block/laser_side",
+    "west": "buildcraft:block/laser_side"
+  }
+}
